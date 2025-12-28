@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale</title>
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+</head>
+<body>
+          <nav class="navbar navbar-expand-lg navbar-light py-4 bg-white sticky-top shadow-sm">
+        <div class="container border-bottom pb-3">
+            <a class="navbar-brand d-flex align-items-center fw-bold fs-3 text-primary" href="#">
+                <img src="../images/Logo.png" alt="Logo" class="me-2 rounded"> eatly
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav mx-auto gap-4">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="../index.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/blog.html">Blog</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" data-bs-toggle="dropdown">Contact</a>
+                      
+                        <ul class="dropdown-menu border-0 shadow" id="header-dropdown">
+                             <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/contact.html">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/delivers.html">Delivers</a></li>
+                             <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/pricing.html">Pricing</a></li>
+                              <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/sale.html">Sale</a></li>
+                               <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/orders.html">Orders</a></li>
+                                <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/support.html">Support</a></li>
+                                 <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/email.html">Email</a></li>
+                                  <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/sign-up.html">Sign UP</a></li>
+                                   <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/sign-in.html">Sign in</a></li>
+                                    <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/wait.html">Wait</a></li>
+                                     <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/password.html">Password</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-4">
+                    <button id="darkModeBtn" class="btn fw-bold text-secondary border-0">🌙 Mode</button>
+                    <button class="btn btn-primary px-4 py-2 fw-bold rounded-pill">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+       <section class="container my-5">
+        <div class="position-relative overflow-hidden p-5 text-white shadow-lg" style="background-color: #6C5CE7; border-radius: 30px;">
+            <div class="row align-items-center">
+                <div class="col-md-7 position-relative" style="z-index: 2;">
+                    <h2 class="display-5 fw-bold mb-4">GET 50%</h2>
+                    <div class="bg-white p-2 rounded-pill d-flex align-items-center shadow" style="max-width: 450px;">
+                        <input type="email" class="form-control border-0 bg-transparent px-4" placeholder="Enter Your Email Address">
+                        <button class="btn btn-primary rounded-pill px-4 py-2 fw-bold" style="background-color: #6C5CE7; border: none;">SUBSCRIBE</button>
+                    </div>
+                </div>
+                <div class="col-md-5 text-center position-relative">
+                    <img src="../images/259cf2c1193802abe3931db16bc288773b680095.png" alt="Food" class="img-fluid rounded-circle border border-5 border-white shadow" style="width: 250px; background: white;">
+                </div>
+            </div>
+            <div class="position-absolute top-0 start-0 w-100 h-100 opacity-10" style="background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 20px 20px;"></div>
+        </div>
+    </section>
+    <div class="container py-5">
+    <h2 class="text-center fw-bold mb-5">
+        Latest <span style="color: #6f42c1;">Articles</span>
+    </h2>
+    
+    <div class="row g-4" id="articles-list">
+        </div>
+
+    <div class="d-flex justify-content-center align-items-center mt-5 gap-3">
+        <div class="p-2 bg-white rounded-circle shadow-sm" style="cursor: pointer; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </div>
+        <div class="p-2 bg-white rounded-circle shadow-sm" style="cursor: pointer; width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        </div>
+    </div>
+</div>
+   <section class="container my-5 py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Frequently Asked <br> <span class="text-primary">Questions</span></h2>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8">
+            <div class="accordion accordion-flush" id="faqAccordion"></div>
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-white pt-5 pb-3">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center pb-4 border-bottom">
+                <div class="d-flex align-items-center mb-3 mb-md-0">
+                    <div class="bg-primary p-2 rounded me-2" style="background-color: #6C5CE7 !important;">
+                        <i class="fas fa-utensils text-white"></i>
+                    </div>
+                    <h4 class="fw-bold mb-0 text-primary" style="color: #6C5CE7 !important;">eatly</h4>
+                </div>
+                <ul class="nav">
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">Blog</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">Pricing</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">About Us</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">Contact</a></li>
+                </ul>
+            </div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+                <p class="text-secondary mb-0">© 2023 EATLY All Rights Reserved.</p>
+                <div class="fs-5">
+                    <a href="#" class="text-secondary me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-secondary me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-secondary me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-secondary"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../JavaScript/delivers.js"></script>
+    <script src="../JavaScript/sale.js"></script>
+</body>
+</html>

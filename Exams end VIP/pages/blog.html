@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light py-5">
+     <nav class="navbar navbar-expand-lg navbar-light py-4 bg-white sticky-top shadow-sm">
+        <div class="container border-bottom pb-3">
+            <a class="navbar-brand d-flex align-items-center fw-bold fs-3 text-primary" href="#">
+                <img src="../images/Logo.png" alt="Logo" class="me-2 rounded"> eatly
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav mx-auto gap-4">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="../index.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#">Blog</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" data-bs-toggle="dropdown">Contact</a>
+                      
+                        <ul class="dropdown-menu border-0 shadow" id="header-dropdown">
+                             <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/contact.html">Contact</a></li>
+                            <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/delivers.html">Delivers</a></li>
+                             <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/pricing.html">Pricing</a></li>
+                              <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/sale.html">Sale</a></li>
+                               <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/orders.html">Orders</a></li>
+                                <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/support.html">Support</a></li>
+                                 <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/email.html">Email</a></li>
+                                  <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/sign-up.html">Sign UP</a></li>
+                                   <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/sign-in.html">Sign in</a></li>
+                                    <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/wait.html">Wait</a></li>
+                                     <li class="nav-item"><a class="nav-link fw-semibold" href="../pages/password.html">Password</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-4">
+                    <button id="darkModeBtn" class="btn fw-bold text-secondary border-0">🌙 Mode</button>
+                    <button class="btn btn-primary px-4 py-2 fw-bold rounded-pill">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+<div class="container">
+    <div class="row g-4 mt-5">
+        
+        <div class="col-lg-8">
+            <div class="bg-primary p-5 rounded-5 text-white position-relative overflow-hidden">
+                <div class="row align-items-center">
+                    <div class="col-7">
+                        <h1 class="display-3 fw-bold mb-0">50% OFF</h1>
+                        <h2 class="display-5 fw-bold text-white-50">WEEKEND</h2>
+                    </div>
+                    <div class="col-5">
+                        <div class="rounded-circle bg-white shadow-lg p-2 d-none d-md-block float-end">
+                             <img src="../images/259cf2c1193802abe3931db16bc288773b680095.png" class="rounded-circle img-fluid" alt="Food">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-center gap-2 mt-4">
+                <div class="bg-primary px-4 py-1 rounded-pill"></div>
+                <div class="bg-secondary bg-opacity-25 px-3 py-1 rounded-pill"></div>
+                <div class="bg-secondary bg-opacity-25 px-3 py-1 rounded-pill"></div>
+            </div>
+
+            <div class="mt-5">
+                <input type="text" class="form-control form-control-lg border-0 bg-secondary bg-opacity-10 rounded-4 p-4 shadow-sm" placeholder="Search">
+            </div>
+
+            <div class="mt-4 p-1 bg-primary rounded-4 d-flex">
+                <button class="btn btn-white bg-white w-50 rounded-4 fw-bold py-3 text-primary shadow-sm">Food</button>
+                <button class="btn btn-primary w-50 rounded-4 fw-bold py-3 border-0">Restaurant</button>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card border-0 shadow-sm rounded-5 p-4">
+                <h5 class="fw-bold mb-4">Category</h5>
+                
+                <div class="row g-2 mb-4">
+                    <div class="col-3">
+                        <div class="bg-warning bg-opacity-25 p-3 rounded-4 text-center">
+                            <span class="d-block fs-4">🍕</span>
+                            <small class="text-warning fw-bold">Pizza</small>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="bg-danger bg-opacity-10 border border-danger border-2 p-3 rounded-4 text-center">
+                            <span class="d-block fs-4">🌭</span>
+                            <small class="text-danger fw-bold">Asian</small>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="bg-info bg-opacity-10 p-3 rounded-4 text-center">
+                            <span class="d-block fs-4">🍩</span>
+                            <small class="text-info fw-bold">Donat</small>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="bg-primary bg-opacity-10 p-3 rounded-4 text-center">
+                            <span class="d-block fs-4">🍦</span>
+                            <small class="text-primary fw-bold">Ice</small>
+                        </div>
+                    </div>
+                </div>
+
+                <h5 class="fw-bold mb-3">Sort By</h5>
+                <div class="d-flex justify-content-between mb-3">
+                    <span class="text-muted small">Recommended</span>
+                    <span class="text-primary fw-bold small">Fast Delivery</span>
+                </div>
+                <div class="mb-4">
+                    <span class="text-muted small">Most Popular</span>
+                </div>
+
+                <h5 class="fw-bold mb-3">Price</h5>
+                <input type="range" class="form-range" id="pRange">
+                <div class="d-flex justify-content-between text-muted x-small">
+                    <small>$0</small>
+                    <small>$25</small>
+                    <small>$50</small>
+                    <small>$100</small>
+                    <small>$1000</small>
+                </div>
+
+                <button class="btn btn-primary btn-lg w-100 mt-4 rounded-4 fw-bold py-3 shadow">Apply</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+   <div class="container">
+  <section class="d-flex justify-content-between align-items-center mb-4 mt-5">
+    <h3 class="fw-bold images/bir.png">
+      Our Top <span class="text-primary">Restaurants</span>
+    </h3>
+    <a href="#" class="text-secondary text-decoration-none">
+      View All <i class="bi bi-arrow-right"></i>
+    </a>
+   </section>
+
+  <div class="row g-4 mb-5 " id="restaurant"></div>
+
+</section>
+ </div>
+ <hr>
+
+<div class="container">
+  
+  <section class="mb-5">
+    <h3 class="mb-4">
+      Our <span class="text-primary text-center justify-content-center">Top Dishes</span>
+    </h3>
+
+    <div class="row g-4" id="dishes"></div>
+  </section>
+
+  <section class="row align-items-center">
+
+    <section class="col-md-6 mb-4 mb-md-0">
+      <h3>
+        Control <span class="text-primary">Purchases</span><br>
+        Via Dashboard
+      </h3>
+
+      <ul class="list-group mt-4" id="orders"></ul>
+    </section>
+
+    <section class="col-md-6 mb-5">
+      <div class="card shadow-sm p-4">
+        <h5 class="mb-4">Purchases</h5>
+
+        <div class="mb-4">
+          <small class="d-block">Expense</small>
+          <div class="d-flex justify-content-between">
+            <span class="text-muted">Increased by 10%</span>
+            <strong>$409.00</strong>
+          </div>
+          <div class="progress mt-2">
+            <div class="progress-bar" style="width:70%"></div>
+          </div>
+        </div>
+
+        <div>
+          <small class="d-block">Voucher Usage</small>
+          <div class="d-flex justify-content-between">
+            <span class="text-muted">Increased by 5%</span>
+            <strong>$45.78</strong>
+          </div>
+          <div class="progress mt-2">
+            <div class="progress-bar bg-warning" style="width:40%"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </section>
+</div>
+<hr>
+<div class="container mb-5" style="max-width: 800px;">
+    
+    <div class="text-center mb-5">
+        <h2 class="fw-bold mb-0">Frequently Asked</h2>
+        <h2 class="fw-bold" style="color: #6f42c1;">Questions</h2>
+    </div>
+
+    <div class="list-group list-group-flush shadow-sm rounded">
+        
+        <div class="list-group-item bg-white py-3 border-bottom">
+            <div class="d-flex justify-content-between align-items-center role-button" style="cursor: pointer;">
+                <h6 class="mb-0 fw-bold">How long does delivery take?</h6>
+                <span class="btn btn-sm rounded-circle text-white fw-bold" style="background-color: #6f42c1; width: 30px; height: 30px; line-height: 18px;">+</span>
+            </div>
+            <div class="faq-answer d-none mt-3 text-secondary">
+                Yetkazib berish vaqti manzilingizga qarab 30 daqiqadan 1 soatgacha davom etishi mumkin.
+            </div>
+        </div>
+
+        <div class="list-group-item bg-white py-3 border-bottom">
+            <div class="d-flex justify-content-between align-items-center role-button" style="cursor: pointer;">
+                <h6 class="mb-0 fw-bold">How Does It Work?</h6>
+                <span class="btn btn-sm rounded-circle text-white fw-bold" style="background-color: #6f42c1; width: 30px; height: 30px; line-height: 18px;">+</span>
+            </div>
+            <div class="faq-answer d-none mt-3 text-secondary">
+                Xizmatdan foydalanish uchun ro'yxatdan o'ting va o'zingizga yoqqan mahsulotni tanlang.
+            </div>
+        </div>
+
+        <div class="list-group-item bg-white py-3 border-bottom">
+            <div class="d-flex justify-content-between align-items-center role-button" style="cursor: pointer;">
+                <h6 class="mb-0 fw-bold">How does your food delivery service work?</h6>
+                <span class="btn btn-sm rounded-circle text-white fw-bold" style="background-color: #6f42c1; width: 30px; height: 30px; line-height: 18px;">+</span>
+            </div>
+            <div class="faq-answer d-none mt-3 text-secondary">
+                Biz eng sara restoranlar bilan hamkorlikda taomlarni tezkor yetkazib beramiz.
+            </div>
+        </div>
+
+        <div class="list-group-item bg-white py-3 border-bottom">
+            <div class="d-flex justify-content-between align-items-center role-button" style="cursor: pointer;">
+                <h6 class="mb-0 fw-bold">What payment options do you accept?</h6>
+                <span class="btn btn-sm rounded-circle text-white fw-bold" style="background-color: #6f42c1; width: 30px; height: 30px; line-height: 18px;">+</span>
+            </div>
+            <div class="faq-answer d-none mt-3 text-secondary">
+                Biz barcha turdagi kredit kartalari (UzCard, Humo, Visa) va naqd pulni qabul qilamiz.
+            </div>
+        </div>
+
+    </div>
+</div>
+
+    <footer class="bg-white pt-5 pb-3">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center pb-4 border-bottom">
+                <div class="d-flex align-items-center mb-3 mb-md-0">
+                    <div class="bg-primary p-2 rounded me-2" style="background-color: #6C5CE7 !important;">
+                        <i class="fas fa-utensils text-white"></i>
+                    </div>
+                    <h4 class="fw-bold mb-0 text-primary" style="color: #6C5CE7 !important;">eatly</h4>
+                </div>
+                <ul class="nav">
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">Blog</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">Pricing</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">About Us</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link text-secondary px-3">Contact</a></li>
+                </ul>
+            </div>
+            <div class="d-flex flex-wrap justify-content-between align-items-center mt-4">
+                <p class="text-secondary mb-0">© 2023 EATLY All Rights Reserved.</p>
+                <div class="fs-5">
+                    <a href="#" class="text-secondary me-3"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-secondary me-3"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-secondary me-3"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-secondary"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+ <script src="../JavaScript/blog.js"></script>
+ <script src="../JavaScript/main.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+|
+\
+\
+\'\]'[\
+]p[;']p[ujiyhuy7rft54ed342q1231 
+
+
+
+
+
+
+</html>
